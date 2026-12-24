@@ -1,0 +1,16 @@
+name: Feature / Workflow Request
+description: Propose a new Git workflow, template, or governance improvement.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Problem & Goal
+      placeholder: What workflow or pain point does this address?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      placeholder: Outline the template, guide, or automation.

@@ -1,0 +1,11 @@
+documentation:
+  - changed-files:
+      - any-glob-to-any-file: ['docs/**', '*.md']
+
+ci-cd:
+  - changed-files:
+      - any-glob-to-any-file: ['.github/workflows/**']
+
+governance:
+  - changed-files:
+      - any-glob-to-any-file: ['.github/CODEOWNERS', '.github/ISSUE_TEMPLATE/**', 'SECURITY.md']
